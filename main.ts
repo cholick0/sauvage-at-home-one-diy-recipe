@@ -15,12 +15,18 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// Revised after the first test run (886 chars, gate pass): the note list
+// became an explained architecture (why each share sits where it does),
+// the bergamot is named Calabrian in the ingredient list, the two
+// smallest measures gained drop equivalents for beginners without a
+// fine pipette, the finish gained a 24 h chill-and-filter step, and
+// the safety line now says to stop if irritated and why FCF bergamot
+// is chosen (it avoids sun sensitivity).
 const ENTRY = `Sauvage at Home — 30 ml EDP at 20% (original inspired-by recipe, not the Dior formula)
-Notes: bergamot on top; Sichuan pepper, lavender and star anise in the heart; ambroxan and vanilla at the base.
-Concentrate 6.0 ml, measured with a pipette: ambroxan 10% in perfumer's alcohol 2.2 ml, bergamot FCF essential oil 1.6 ml, lavender essential oil 1.2 ml, vanillin 10% in DPG 0.5 ml, Sichuan pepper essential oil 0.35 ml, star anise essential oil 0.15 ml.
-In a glass vial add base first, then the heart oils, bergamot last; swirl, cap, macerate 7 days in the dark, swirling daily.
-Add 24 ml perfumer's alcohol (95% ethanol): 30 ml at 20% concentrate. Rest 14 days dark, swirl every 2-3 days, then filter into a spray bottle.
-Safety: patch-test inner elbow 24 h before use; alcohol is flammable — no flames or sparks, ventilate, wear gloves; store sealed, cool and dark, away from children.`;
+Architecture: Calabrian bergamot opens bright; Sichuan pepper sparks over a lavender and star anise heart; ambroxan and vanilla carry the dry, mineral drydown.
+Concentrate 6.0 ml by pipette: ambroxan 10% in perfumer's alcohol 2.2 ml, Calabrian bergamot FCF oil 1.6 ml, lavender oil 1.2 ml, vanillin 10% in DPG 0.5 ml, Sichuan pepper oil 0.35 ml (7 drops), star anise oil 0.15 ml (3 drops).
+In a glass vial: base first, then heart oils, bergamot last; swirl, cap, macerate 7 days dark, swirling daily. Add 24 ml perfumer's alcohol (95% ethanol) for 30 ml at 20%; rest 14 days dark, swirl every 2-3 days, chill 24 h and filter into a spray bottle.
+Safety: patch-test the inner elbow 24 h before wearing, stop if irritated; FCF bergamot avoids sun sensitivity; alcohol is flammable — ventilate, no flames or sparks, gloves on; store sealed, cool, dark, away from children.`;
 
 const MIN_CHARS = 1;
 const MAX_CHARS = 1000;
